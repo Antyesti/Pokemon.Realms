@@ -1,0 +1,21 @@
+/* Pokémon Realms theme: soft gradient canvas, glassy rounded cards, dark pill nav with lime accent. Poké Ball red kept for danger/primary-alt. */
+:root{--bg:#E9EEFB;--card:rgba(255,255,255,.72);--ink:#16161A;--text:#1b1b20;--dim:#5E6270;--faint:#8D91A0;--lime:#D8F24A;--lime2:#C6E533;--red:#EE1515;--danger:#D60000;--line:rgba(20,20,30,.09);--r:26px;
+--shadow:0 1px 0 rgba(255,255,255,.9) inset,0 10px 30px rgba(60,80,140,.10),0 1px 3px rgba(20,20,40,.06)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font:15px/1.45 "Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh;background:radial-gradient(1200px 600px at 10% -10%,#DCE6FF 0,transparent 60%),radial-gradient(900px 500px at 100% 0,#EAE2FF 0,transparent 55%),linear-gradient(#EEF2FC,#E6ECF9);background-attachment:fixed}
+h1,h2,h3,h4{margin:0;letter-spacing:-.01em}.dim{color:var(--dim)}.faint{color:var(--faint)}
+.card{background:var(--card);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.8);border-radius:var(--r);box-shadow:var(--shadow);padding:18px}
+.inset{background:rgba(255,255,255,.55);border:1px solid var(--line);border-radius:18px;padding:10px}
+.btn{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.85);border:1px solid var(--line);border-radius:999px;padding:9px 18px;font:600 14px/1 inherit;font-family:inherit;color:var(--ink);cursor:pointer;transition:transform .12s,box-shadow .12s,background .12s}
+.btn:hover{box-shadow:0 6px 16px rgba(60,80,140,.16);transform:translateY(-1px)}.btn:active{transform:none}.btn.on{background:var(--lime);border-color:transparent}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+.btn.primary{background:var(--lime);border-color:transparent;color:var(--ink)}.btn.primary:hover{background:var(--lime2)}
+input,select,textarea{background:rgba(255,255,255,.85);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font:inherit;color:var(--text);outline:none}
+input:focus,select:focus,textarea:focus{border-color:#9BB0F0;box-shadow:0 0 0 3px rgba(120,150,240,.22)}
+.type{display:inline-block;font:700 11px/1 system-ui;color:#fff;padding:4px 9px;border-radius:99px;margin-right:4px;text-shadow:0 1px 1px rgba(0,0,0,.25)}
+.bar{height:8px;border-radius:99px;background:rgba(20,20,40,.08);overflow:hidden}.bar>i{display:block;height:100%;border-radius:99px;background:#3cc15a;transition:width .2s}
+.shiny{color:#A8650E;font-weight:700}
+.ball{width:34px;height:34px;border-radius:50%;background:linear-gradient(#EE1515 0 46%,#222 46% 54%,#fff 54%);position:relative;box-shadow:0 3px 8px rgba(0,0,0,.25);flex:none}
+.ball:after{content:"";position:absolute;left:50%;top:50%;width:11px;height:11px;margin:-5.5px;border-radius:50%;background:#fff;border:3px solid #222}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.grid{display:grid;gap:16px}
+table{border-collapse:collapse}td,th{padding:6px 8px;border-bottom:1px solid var(--line)}
