@@ -19,8 +19,8 @@ button,.btn{touch-action:manipulation}
 .identity{gap:7px}.trainer-tag,.mobile-tool{border-radius:40px;border:1px solid white;box-shadow:var(--shadow);background:var(--glass);padding:0 16px 0 5px;cursor:pointer;gap:2px;color:inherit}
 .trainer-tag b{max-width:112px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
 .trainer-tag .av{width:44px;height:44px}.mobile-tool{display:none}
-.menu{top:54px;left:auto;right:0;border-radius:22px;box-shadow:0 16px 50px #24315b35}
-.menu button{display:flex;gap:12px;align-items:center;text-align:left;padding:10px;border:none;border-radius:14px;background:none;color:inherit;cursor:pointer}
+.menu{top:54px;left:50%;right:auto;transform:translateX(-50%);border-radius:22px;box-shadow:0 16px 50px #24315b35}
+.menu button{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;gap:6px;align-items:center;text-align:center;padding:10px;border:none;border-radius:14px;background:none;color:inherit;cursor:pointer}
 .menu button:hover,.menu .on{background:var(--mist)}.menu .ic{color:var(--lime)}
 .page{align-items:center;margin:0 0 18px}.page h1{font-size:clamp(28px,3vw,38px);letter-spacing:-.04em}
 .version,.region,.onb h3,#coords{letter-spacing:.08em;font-weight:750;font-size:11px;text-transform:uppercase;color:var(--dim)}
@@ -196,7 +196,7 @@ kbd{font-family:inherit;letter-spacing:.07em;font-weight:700;color:var(--ink);pa
   .nav .btn{flex-direction:column;gap:4px;padding:8px 6px;font-size:11.5px;flex:1;border-radius:20px;position:relative}
   .nav,.dd{position:static}.nav{border-radius:26px;gap:1px;padding:5px}
   .dd{flex:1}.dd #acc{width:100%}.nav .dot{position:absolute;right:14%;top:8px}
-  .menu{position:absolute;top:calc(100% + 6px);left:auto;width:min(350px,100%);right:0}
+  .menu{position:absolute;top:calc(100% + 6px);width:min(350px,100%)}
   #acc svg:last-child{display:none}.page{margin:0 0 12px}.page h1{font-size:27px}
   .position{font-size:16px;flex:1 0 100%}.field-head{flex-wrap:wrap;gap:8px}
   #coords{margin-left:auto}.field-head .btn{flex:1;white-space:nowrap;padding:9px 5px}
@@ -916,3 +916,67 @@ body img.primal-symbol{display:inline-block;width:1.08em;height:1.08em;vertical-
 .nat-menu{position:absolute;top:calc(100% + 4px);left:0;z-index:30;display:grid;min-width:100%;width:max-content;max-width:calc(100vw - 48px);max-height:280px;overflow:auto;padding:6px;background:#fff;border-radius:12px;box-shadow:0 8px 24px #10234340}
 .nat-menu button{border:0;background:transparent;color:#17263d;padding:7px 10px;border-radius:8px;font:inherit;text-align:left;cursor:pointer}
 .nat-menu button:hover,.nat-menu button:focus-visible,.nat-menu button[aria-pressed="true"]{background:#e8edf5}
+
+/* Kalos */
+.token.portal,#field.all .token.portal{display:grid;place-items:center;border:0;box-shadow:none;background:none;pointer-events:none}
+#field.all .token.portal{min-width:19px;z-index:1}
+.token.portal img,.portal-key{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 1px 1px #241745aa) drop-shadow(0 0 2px white)}
+.portal-key{display:inline-block;width:20px;height:20px;vertical-align:middle}
+button[data-ev="687"]{rotate:180deg}
+.assembly{margin-top:24px;padding:18px}
+.assembly .sech,.z-stock{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.assembly .sech{justify-content:space-between}
+.assembly h3{margin:0}
+.assembly-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,355px),1fr));gap:10px}
+.assembly-grid .evrow{margin:0;flex-wrap:wrap}
+.assembly-grid .evrow>img{width:52px;height:52px;object-fit:contain}
+.z-stock{font-size:14px;font-weight:700;display:inline-flex}
+.z-stock .z-part{width:28px;height:28px;object-fit:contain}
+.res-hero>.z-part{width:112px;height:112px;object-fit:contain;filter:drop-shadow(0 5px 8px #2344)}
+
+/* Furfrou grooming in Pokémon details */
+.grooming{margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:18px;background:#fff9;font-size:14px;line-height:1.45;container-type:inline-size}
+.grooming p{margin:9px 0}
+.groom-head,.groom-tier{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.groom-head{flex-wrap:wrap}
+.groom-head h3{font-size:18px;margin:0}
+.groom-head>span,.grooming details,.grooming p.dim{font-size:13px}
+.groom-price{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.groom-odds{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.groom-tier{padding:9px 10px;font-size:13px}
+.groom-tier+.groom-tier{border-top:1px solid var(--line)}
+.groom-tier>span:nth-child(2){flex:1}
+.groom-tier.rolled{background:#f3fac9}
+.groom-stars{display:inline-block;min-width:5em;line-height:1;font-weight:800;white-space:nowrap}
+.groom-stars.rank-3{color:#216487}
+.groom-stars.rank-4{color:#7544aa}
+.groom-stars.rank-5{color:#986000}
+.grooming details{margin-top:8px}
+.grooming summary{cursor:pointer;color:var(--dim)}
+.grooming table{width:100%;text-align:right}
+.grooming th{text-align:right}
+.grooming :is(td,th):first-child{text-align:left}
+.groom-sale,.groom-result{padding:12px;border-radius:14px}
+.groom-sale{color:#93224b;background:#ffedf3}
+.groom-result{margin-top:12px;background:#edf2fc;outline:none}
+.groom-result .groom-stars{font-size:16px}
+.groom-result .groom-head b{font-size:15px}
+.groom-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.groom-choices button{display:flex;flex-direction:column;align-items:center;gap:5px;font:inherit;color:inherit;cursor:pointer;border-radius:14px;padding:10px 4px;border:1px solid var(--line);background:white}
+.groom-choices button:is(:hover,:focus-visible){border-color:#8caa06;box-shadow:0 3px 12px #31461a12}
+.groom-choices img{width:72px;max-width:100%;height:70px;object-fit:contain}
+.groom-choices button span{font-weight:700;font-size:13px;border-radius:30px;padding:5px 13px;margin-top:auto;background:var(--lime)}
+.grooming .row{gap:8px}
+.grooming .row button{justify-content:center}
+.grooming>small{display:block;margin-top:8px}
+@container (max-width:395px){
+  .groom-choices{grid-template-columns:1fr}
+  .groom-choices button{flex-direction:row;padding:5px 8px;text-align:left;font-size:13px}
+  .groom-choices img{width:42px;height:44px}
+  .groom-choices button span{margin:auto 0 auto auto}
+  .groom-tier{font-size:12px;gap:5px}
+  .grooming :is(th,td){padding:5px 2px;font-size:12px}
+  .grooming .row button{padding:9px 12px}
+}
+
+.dxd .meow-tabs{display:flex;gap:8px;margin:4px 0 14px}.meow-tabs .btn{flex:1}
